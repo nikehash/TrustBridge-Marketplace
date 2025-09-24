@@ -1,4 +1,4 @@
-# TrustBridge Marketplace Ì¥ù
+# TrustBridge Marketplace
 
 A decentralized escrow system built with Clarity smart contracts that enables secure peer-to-peer transactions with automatic fund release, dispute resolution, and reputation tracking. Perfect for marketplaces, freelance platforms, and any P2P commerce requiring trust and security.
 
@@ -8,13 +8,13 @@ TrustBridge Marketplace implements a comprehensive escrow system where buyers an
 
 ## Features
 
-- **Ì¥í Secure Escrow System**: Multi-state workflow with fund protection
-- **ÔøΩÔøΩ STX Integration**: Native STX deposits, withdrawals, and transfers
-- **‚öñÔ∏è Dispute Resolution**: Built-in arbitration system for conflict resolution
-- **‚≠ê Reputation System**: Track user history and build marketplace trust
-- **‚è∞ Time-Based Controls**: Automatic expiry and deadline management
-- **Ì≤∏ Platform Fees**: Configurable fee structure for sustainability
-- **Ìª°Ô∏è Security First**: Comprehensive input validation and state management
+- **Secure Escrow System**: Multi-state workflow with fund protection
+- **STX Integration**: Native STX deposits, withdrawals, and transfers
+- **Dispute Resolution**: Built-in arbitration system for conflict resolution
+- **Reputation System**: Track user history and build marketplace trust
+- **Time-Based Controls**: Automatic expiry and deadline management
+- **Platform Fees**: Configurable fee structure for sustainability
+- **Security First**: Comprehensive input validation and state management
 
 ## Smart Contract Architecture
 
@@ -295,4 +295,4 @@ For questions and support:
 
 ---
 
-**Built with Ì¥í for secure decentralized commerce**
+**Built with security for secure decentralized commerce**

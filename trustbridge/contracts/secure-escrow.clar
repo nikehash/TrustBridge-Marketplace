@@ -1,33 +1,3 @@
-
-;; title: secure-escrow
-;; version:
-;; summary:
-;; description:
-
-;; traits
-;;
-
-;; token definitions
-;;
-
-;; constants
-;;
-
-;; data vars
-;;
-
-;; data maps
-;;
-
-;; public functions
-;;
-
-;; read only functions
-;;
-
-;; private functions
-;;
-
 ;; TrustBridge Marketplace - Secure Escrow Contract
 ;; A decentralized escrow system for secure peer-to-peer transactions
 
